@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="zh-Hang-TW">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <title>喜好K-POP音樂對網路資訊搜尋決策影響之研究</title>
+
+    <!-- MDB icon -->
+    <link rel="icon" href="img/mdb-favicon.ico" type="image/x-icon" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <!-- Google Fonts Roboto -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" />
+    <!-- MDB ESSENTIAL -->
+    <link rel="stylesheet" href="css/mdb.min.css" />
+    <!-- MDB PLUGINS -->
+    <link rel="stylesheet" href="plugins/css/all.min.css" />
+
+    <!-- Custom styles -->
+    <style>
+        .navbar-dark .nav-item .nav-link {
+            color: #fff;
+        }
+
+        .navbar-dark .nav-item .nav-link:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            border-radius: 0.25rem;
+            color: #fff;
+        }
+
+        .fa-li {
+            position: relative;
+            left: 0;
+        }
+
+        .text-truncate-2 {
+            text-overflow: -o-ellipsis-lastline;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            line-clamp: 2;
+            -webkit-box-orient: vertical;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- === navbar ============================================================= -->
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-light bg-light">
+        <!-- Container wrapper -->
+        <div class="container-fluid">
+            <!-- Navbar brand -->
+            <a class="navbar-brand" href="#">
+                <img src="img/LOGO 1.png" height="50" alt="" loading="lazy" />
+            </a>
+            <!-- Toggle button -->
+            <button class="navbar-toggler" type="button" data-mdb-toggle="collapse"
+                data-mdb-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <!-- Collapsible wrapper -->
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <!-- Left links -->
+                <ul class="navbar-nav me-auto mb-1 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">首頁</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">熱門</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">男團</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">女團</a>
+                    </li>
+                </ul>
+                <!-- Left links -->
+            </div>
+            <!-- Collapsible wrapper -->
+        </div>
+        <!-- Container wrapper -->
+    </nav>
+    <!-- Navbar -->
+
+    <!-- === End navbar ========================================================== -->
+
+
+
+
+
+    <!-- === carousel ============================================================= -->
+
+    <div id="carousel名稱" class="carousel slide carousel-fade carousel-dark" data-mdb-interval="2000"
+        data-mdb-ride="carousel" data-mdb-carousel-init>
+
+        <!-- 項目符號 -->
+        <div class="carousel-indicators">
+            <button type="button" data-mdb-target="#carousel名稱" data-mdb-slide-to="0" class="active" aria-current="true"
+                aria-label="Slide 1"></button>
+            <button type="button" data-mdb-target="#carousel名稱" data-mdb-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-mdb-target="#carousel名稱" data-mdb-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-mdb-target="#carousel名稱" data-mdb-slide-to="3" aria-label="Slide 4"></button>
+            <button type="button" data-mdb-target="#carousel名稱" data-mdb-slide-to="4" aria-label="Slide 5"></button>
+            <button type="button" data-mdb-target="#carousel名稱" data-mdb-slide-to="4" aria-label="Slide 6"></button>
+        </div>
+        <div class="carousel-inner shadow-6-strong rounded-5 ">
+            <div class="carousel-item active" data-mdb-interval="2000">
+                <img src="img/aespa-photo1.png" class="d-block w-100" alt="..." />
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>喜好K-POP音樂對網路資訊搜尋決策影響之研究</h5>
+                    <p>組員：黃子芮、曾丞妤、黃幼欣</p>
+                </div>
+            </div>
+            <div class="carousel-item active" data-mdb-interval="2000">
+                <img src="img/mis9-photo.jpeg" class="d-block w-100" alt="..." />
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>喜好K-POP音樂對網路資訊搜尋決策影響之研究</h5>
+                    <p>組員：黃子芮、曾丞妤、黃幼欣</p>
+                </div>
+            </div>
+            <div class="carousel-item active" data-mdb-interval="2000">
+                <img src="img/svt-photo2.jpeg" class="d-block w-100" alt="..." />
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>喜好K-POP音樂對網路資訊搜尋決策影響之研究</h5>
+                    <p>組員：黃子芮、曾丞妤、黃幼欣</p>
+                </div>
+            </div>
+            <div class="carousel-item" data-mdb-interval="2000">
+                <img src="img/bnd-photo2.jpeg" class="d-block w-100" alt="..." />
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>喜好K-POP音樂對網路資訊搜尋決策影響之研究</h5>
+                    <p>組員：黃子芮、曾丞妤、黃幼欣</p>
+                </div>
+            </div>
+            <div class="carousel-item" data-mdb-interval="2000">
+                <img src="img/ehp-photo2.png" class="d-block w-100" alt="..." />
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>喜好K-POP音樂對網路資訊搜尋決策影響之研究</h5>
+                    <p>組員：黃子芮、曾丞妤、黃幼欣</p>
+                </div>
+            </div>
+            <div class="carousel-item" data-mdb-interval="2000">
+                <img src="img/tws-photo2.jpeg" class="d-block w-100" alt="..." />
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>喜好K-POP音樂對網路資訊搜尋決策影響之研究</h5>
+                    <p>組員：黃子芮、曾丞妤、黃幼欣</p>
+                </div>
+            </div>
+        </div><!-- carousel-inner -->
+        <!-- 前後切換 button -->
+        <button class="carousel-control-prev" type="button" data-mdb-target="#carousel名稱" data-mdb-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-mdb-target="#carousel名稱" data-mdb-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+
+    </div><!-- carousel -->
+
+    <!-- === End carousel ========================================================== -->
+
+    <br>
+    <br>
+    <br>
+
+    <!-- === card 1 ============================================================= -->
+
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/ehp-photo1.jpeg" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">ENHYPEN</h5>
+                        <p class="card-text">
+                            經由選秀節目《I-LAND》成立之七人韓國男子團體，所屬經紀公司為BELIFT LAB，由HEESEUNG、JAY、JAKE、SUNGHOON、SUNOO、JUNGWON、NI-KI所組成，於2020年11月30日以《Border: Day One》正式出道。
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/skz-photo1.JPG" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">Stray Kids</h5>
+                        <p class="card-text">
+                            JYP娛樂於2018年推出的男團，簡稱為SKZ。成員有方燦、Lee Know、彰彬、鉉辰、HAN、Felix、昇玟及I.N，並由方燦擔任隊長。2018年3月25日發行《Stray Kids UNVEIL [Op. 01 : I am NOT]》正式出道。
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/tws-photo1.jpeg" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">TWS</h5>
+                        <p class="card-text">
+                            Pledis娛樂於2024年推出的6人男團，成員有SHINYU、DOHOON、YOUNGJAE、JIHOON、HANJIN、KYUNGMIN，由SHINYU擔任隊長。團體於2024年1月22日以《Sparkling Blue》出道，TWS為「TWENTY FOUR SEVEN WITH US」的縮寫。
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/bnd-photo1.jpeg" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">BOYNEXTDOOR</h5>
+                        <p class="card-text">
+                            KOZ娛樂於2023年推出的6人男子團體，由SUNGHO、RIWOO、JAEHYUN、TAESAN、LEEHAN、WOONHAK所組成，並由JAEHYUN擔任隊長，BOYNEXTDOOR於2023年5月30日發行首張單曲專輯《WHO!》正式出道。
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+        </div><!-- Row -->
+    </div><!--Container -->
+
+
+    <!-- === End card 1 ========================================================== -->
+
+    <br>
+    <br>
+
+    <!-- === card 2 ============================================================= -->
+
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/bts-photo1.jpg" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">BTS</h5>
+                        <p class="card-text">
+                            防彈少年團，常被稱為BTS，所屬經紀公司為Big Hit，是一支成立於2010年的韓國男子音樂團體，由Jin、SUGA、j-hope、RM、Jimin、V、Jung Kook共7名成員組成。並由RM擔任隊長，於2013年以單曲專輯《2 COOL 4 SKOOL》出道。
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/svt-photo1.jpeg" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">SEVENTEEN</h5>
+                        <p class="card-text">
+                            Pledis娛樂於2015年推出的十三人男子團體，成員有S.COUPS、淨漢、JOSHUA、JUN、HOSHI、圓佑、WOOZI、THE 8、DK、珉奎、勝寛、VERNON、DINO。由S.COUPS擔任隊長，於5月26日發行首張迷你專輯《17 Carat》出道。
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/txt-photo1.jpeg" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">TXT</h5>
+                        <p class="card-text">
+                            全稱為TOMORROW X TOGETHER，簡稱TXT，為BIGHIT MUSIC於2019年推出的男子音樂團體，由然竣、秀彬、杋圭、太顯、休寧凱五位成員組成，由秀彬擔任隊長。於2019年3月4日發行首張專輯《The Dream Chapter: STAR》
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/其他.png" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">其他男團</h5>
+                        <p class="card-text">
+                            Super Junior / BIGBANG / SHINee / EXO / NCT U / NCT 127 / NCT DREAM / ASTRO / ATEEZ / WayV / Cravity / TREASURE / &TEAM/ PLAVE / ZEROBASEONE / RIIZE / NOWZ / Xdinary Heroes / NCT WISH / CORTIS
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+        </div><!-- Row -->
+    </div><!--Container -->
+
+    <!-- === End card 2 ========================================================== -->
+
+    <br>
+    <br>
+
+    <!-- === card 3 ============================================================= -->
+
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/bp-photo1.JPG" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">BLACKPINK</h5>
+                        <p class="card-text">
+                            YG娛樂旗下於2016年推出的女子音樂團體，由Jisoo、Jennie、Rosé、Lisa組成。每人在不同的領域均具有領導能力，決定不設立隊長。風格上與韓國流行音樂中的「girl crush」概念相關。在2016年8月8日以單曲專輯《Square One》正式出道。
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/(g)i-dle-photo1.JPG" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">I-DLE</h5>
+                        <p class="card-text">
+                            原團名(G)I-DLE，是Cube娛樂於2018年推出的女子音樂團體，初期由六人組成，穗珍於2021年退出後，成員為薇娟、Minnie、小娟、雨琦、舒華，並由小娟擔任隊長。於2018年5月2日以迷你專輯《I Am》出道。
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/nj-photo1.JPG" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">New Jeans</h5>
+                        <p class="card-text">
+                            是ADOR娛樂於2022年推出的女子團體，由Minji、Hanni、Danielle、Haerin和Hyein共5名成員組成，於2022年7月22日以迷你專輯《New Jeans》出道。團名寓意像「新牛仔褲」一樣怎麼穿都不會膩，指的是「迎來新一代流行音樂的團體」。
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/twice-photo1.JPG" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">TWICE</h5>
+                        <p class="card-text">
+                            JYP娛樂旗下9人女子團體，成員有志效、多賢、彩瑛、娜璉、定延、Momo、Sana、Mina、子瑜，由志效擔任隊長。2015年10月20日推出迷你專輯《The Story Begins》出道。團名意為「讓大眾透過耳朵，再由眼睛，獲得雙重的感動。」
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+        </div><!-- Row -->
+    </div><!--Container -->
+
+    <!-- === End card 3 ========================================================== -->
+
+    <br>
+    <br>
+
+    <!-- === card 4 ============================================================= -->
+
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/ive-photo1.JPG" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">IVE</h5>
+                        <p class="card-text">
+                            是韓國STARSHIP娛樂於2021年推出的女子音樂團體，成員包括Yujin、Wonyoung、Liz、Leeseo、Gaeul和Rei，並由Yujin擔任隊長。團名具有「I HAVE」的意思，寓意將所擁有的東西全部展現出來。12月1日發行首張單曲專輯《ELEVEN》正式出道。
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/aespa-photo2.JPG" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">aespa</h5>
+                        <p class="card-text">
+                            SM娛樂於2020年推出的四人女子音樂團體，由Karina、Winter、Giselle、Ningning組成，並由Karina擔任隊長。2020年11月17日以單曲《Black Mamba》出道。團體的主旨是「遇見另一個自我化身，體驗全新世界」。
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/itzy-photo1.JPG" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">ITZY</h5>
+                        <p class="card-text">
+                            JYP娛樂於2019年推出的五人女子團體，成員包括禮志、Lia、留眞、彩領、有娜，並由禮志擔任隊長。於2019年2月12日發行單曲專輯《IT'z Different》出道。團名意味著粉絲、大眾所盼望的一切，ITZY全都具備。
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/其他.png" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">其他女團</h5>
+                        <p class="card-text">
+                            Girls' Generation / MAMAMOO / Red Velvet / fromis_9 / STAYC / Kep1er / LE SSERAFIM / NMIXX / tripleS /  Kiss Of Life / BABYMONSTER / IU / Lee Young Ji / TaeYeon / BoA / HyunA / SOMI / Lee Chae Yeon
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+        </div><!-- Row -->
+    </div><!--Container -->
+
+    <!-- === End card 4 ========================================================== -->
+
+    <br>
+    <br>
+
+    <!-- === card 5 ============================================================= -->
+
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/album.png" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">專輯</h5>
+                        <p class="card-text">
+
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/photocard.png" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">小卡</h5>
+                        <p class="card-text">
+
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/手燈.png" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">手燈</h5>
+                        <p class="card-text">
+
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="card border border-primary shadow-0 ">
+                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                        <img src="img/bear.png" class="img-fluid" />
+                        <a href="#!">
+                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15)"></div>
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">其他周邊</h5>
+                        <p class="card-text">
+
+                        </p>
+
+                        <button type="button" class="btn btn-primary">Read more</button>
+                    </div>
+                </div>
+            </div>
+        </div><!-- Row -->
+    </div><!--Container -->
+
+    <!-- === End card 5 ========================================================== -->
+
+    <br>
+    <br>
+    <br>
+
+
+    <!-- === footer ============================================================= -->
+
+    <!-- Remove the container if you want to extend the Footer to full width. -->
+    <div class="container-fluid">
+
+        <footer class="bg-primary text-center text-lg-start text-white">
+            <!-- Grid container -->
+            <div class="container p-4">
+                <!--Grid row-->
+                <div class="row my-4">
+                    <!--Grid column-->
+                    <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+
+                        <div class="rounded-circle bg-white shadow-1-strong d-flex align-items-center justify-content-center mb-4 mx-auto"
+                            style="width: 150px; height: 150px;">
+                            <img src="img/LOGO 1.png" height="55" alt="" loading="lazy" />
+                        </div>
+
+                        <p class="text-center"></p>
+
+                        <ul class="list-unstyled d-flex flex-row justify-content-center">
+                            <li>
+                                <a class="text-white px-2" href="#!">
+                                    <i class="fab fa-facebook-square"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="text-white px-2" href="#!">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="text-white ps-2" href="#!">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </li>
+                        </ul>
+
+                    </div>
+                    <!--Grid column-->
+
+                    <!--Grid column-->
+                    <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                        <h5 class="text-uppercase mb-4">男團</h5>
+
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>SEVENTEEN</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>ENHYPEN</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>Stray Kids</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>TXT</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>BTS</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>BOYNEXTDOOR</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>TWS</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>其他男團</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <!--Grid column-->
+
+                    <!--Grid column-->
+                    <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                        <h5 class="text-uppercase mb-4">女團</h5>
+
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>BLACKPINK</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>(G)I-DLE</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>New Jeans</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>TWICE</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>IVE</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>aespa</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>ITZY</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>其他女團</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <!--Grid column-->
+
+                    <!--Grid column-->
+                    <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                        <h5 class="text-uppercase mb-4">周邊商品</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>專輯</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>小卡</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>手燈</a>
+                            </li>
+                            <li class="mb-2">
+                                <a href="#!" class="text-white"><i class="fas fa-paw pe-3"></i>其他周邊</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <!--Grid column-->
+                </div>
+                <!--Grid row-->
+            </div>
+            <!-- Grid container -->
+
+            <!-- Copyright -->
+            <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2)">
+                © 2020 Copyright:
+                <a class="text-white" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+            </div>
+            <!-- Copyright -->
+        </footer>
+
+    </div>
+    <!-- End of .container -->
+
+    <!-- === End footer ========================================================== -->
+
+
+
+</body>
+
+<!-- MDB ESSENTIAL -->
+<script type="text/javascript" src="js/mdb.umd.min.js"></script>
+<!-- MDB PLUGINS -->
+<script type="text/javascript" src="plugins/js/all.min.js"></script>
+
+<!-- Custom scripts -->
+<script type="text/javascript">
+
+</script>
+
+</html>
